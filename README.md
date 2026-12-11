@@ -38,7 +38,7 @@ Total: **1,284** lines of code across **21** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,222 · **Forks**: 26 · **Open issues**: 20 · **Contributors**: 14
+- **Stars**: 1,223 · **Forks**: 26 · **Open issues**: 20 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **1,284** lines of code across **21** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 1 | 4 | 0 | 1 | 0 | 6 |
-| 90d | 2026-09-11 | 1 | 4 | 0 | 1 | 0 | 6 |
-| last180d | 2026-06-13 | 1 | 4 | 0 | 1 | 0 | 6 |
-| 360d | 2025-12-15 | 1 | 5 | 1 | 1 | 0 | 7 |
-| last720d | 2024-12-20 | 1 | 8 | 1 | 1 | 0 | 22 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 1 | 4 | 0 | 1 | 0 | 6 |
+| 90d | 2026-09-12 | 1 | 4 | 0 | 1 | 0 | 6 |
+| last180d | 2026-06-14 | 1 | 4 | 0 | 1 | 0 | 6 |
+| 360d | 2025-12-16 | 1 | 5 | 1 | 1 | 0 | 7 |
+| last720d | 2024-12-21 | 1 | 8 | 1 | 1 | 0 | 22 |
 
 ## Release assets
 
@@ -61,6 +61,18 @@ Total: **1,284** lines of code across **21** files in the top 5 languages.
 |-------|-----:|--------|
 | [desed-x86_64-unknown-linux-gnu](https://github.com/SoptikHa2/desed/releases/download/v1.2.3/desed-x86_64-unknown-linux-gnu) | 1.3 MiB | `native/linux/x64/glibc` |
 | [desed-x86_64-unknown-linux-musl](https://github.com/SoptikHa2/desed/releases/download/v1.2.3/desed-x86_64-unknown-linux-musl) | 1.4 MiB | `native/linux/x64/musl` |
+
+## Distribution status
+
+Reported by **31** distros on [repology.org](https://repology.org/project/desed). **14** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.2.3` | ✅ latest |
+| Fedora rawhide | `1.2.3` | ✅ latest |
+| Nix unstable | `1.2.3` | ✅ latest |
+| Void | `1.2.3` | ✅ latest |
+| Alpine edge | `1.2.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -71,4 +83,4 @@ Install metadata for desed lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:02:04Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:15:14Z._
