@@ -88,22 +88,6 @@
   status: newest
   summary: Sed script debugger. Debug and demystify your sed scripts with TUI debugger.
 - repo: fedora_40
-  subrepo: updates
-  srcname: rust-desed
-  binnames:
-    - desed
-    - rust-desed-debuginfo
-    - rust-desed-debugsource
-  visiblename: rust-desed
-  version: 1.2.2
-  origversion: 1.2.2-4.fc40
-  status: outdated
-  summary: Sed script debugger
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: release
   srcname: rust-desed
   binnames:
@@ -114,6 +98,22 @@
   version: 1.2.1
   origversion: 1.2.1-3.fc40
   status: legacy
+  summary: Sed script debugger
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_40
+  subrepo: updates
+  srcname: rust-desed
+  binnames:
+    - desed
+    - rust-desed-debuginfo
+    - rust-desed-debugsource
+  visiblename: rust-desed
+  version: 1.2.2
+  origversion: 1.2.2-4.fc40
+  status: outdated
   summary: Sed script debugger
   licenses:
     - GPL-3.0-or-later
@@ -184,22 +184,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: rust-desed
-  binnames:
-    - desed
-    - rust-desed-debuginfo
-    - rust-desed-debugsource
-  visiblename: rust-desed
-  version: 1.2.2
-  origversion: 1.2.2-7.fc43
-  status: legacy
-  summary: Sed script debugger
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: rust-desed
   binnames:
@@ -215,17 +199,17 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_44
-  subrepo: updates
+- repo: fedora_43
+  subrepo: release
   srcname: rust-desed
   binnames:
     - desed
     - rust-desed-debuginfo
     - rust-desed-debugsource
   visiblename: rust-desed
-  version: 1.2.3
-  origversion: 1.2.3-1.fc44
-  status: newest
+  version: 1.2.2
+  origversion: 1.2.2-7.fc43
+  status: legacy
   summary: Sed script debugger
   licenses:
     - GPL-3.0-or-later
@@ -247,7 +231,7 @@
     - GPL-3.0-or-later
   categories:
     - Unspecified
-- repo: fedora_45
+- repo: fedora_44
   subrepo: updates
   srcname: rust-desed
   binnames:
@@ -256,7 +240,7 @@
     - rust-desed-debugsource
   visiblename: rust-desed
   version: 1.2.3
-  origversion: 1.2.3-1.fc45
+  origversion: 1.2.3-1.fc44
   status: newest
   summary: Sed script debugger
   licenses:
@@ -274,6 +258,22 @@
   version: 1.2.2
   origversion: 1.2.2-9.fc45
   status: legacy
+  summary: Sed script debugger
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - Unspecified
+- repo: fedora_45
+  subrepo: updates
+  srcname: rust-desed
+  binnames:
+    - desed
+    - rust-desed-debuginfo
+    - rust-desed-debugsource
+  visiblename: rust-desed
+  version: 1.2.3
+  origversion: 1.2.3-1.fc45
+  status: newest
   summary: Sed script debugger
   licenses:
     - GPL-3.0-or-later
